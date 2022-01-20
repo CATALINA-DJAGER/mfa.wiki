@@ -1,6 +1,3 @@
-Check-in -> CheckIn
-E-mail -> Email/email
-
 4hrs
 1. Create a model Traveller
 2. Create a model Template
