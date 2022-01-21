@@ -3,4 +3,4 @@
 2. [Fixtures](https://docs.djangoproject.com/en/3.2/howto/initial-data/)
 
 4hrs 
-codewars
+codewars, OOP Principles, SOLID, MVC (find in Django)
