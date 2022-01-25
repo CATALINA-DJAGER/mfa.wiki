@@ -1,6 +1,7 @@
 4hrs
 1. Remove 'Template' model. Set Email.template as path to html file in dir templates.
 2. [Fixtures](https://docs.djangoproject.com/en/3.2/howto/initial-data/)
+3. [KISS, DRY, etc](https://habr.com/ru/company/itelma/blog/546372/)
 
 4hrs 
 codewars, OOP Principles, SOLID, MVC (find in Django)
