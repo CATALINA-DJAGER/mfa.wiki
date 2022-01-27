@@ -1,6 +1,6 @@
 4hrs
 1. [KISS, DRY, **SOLID** etc](https://habr.com/ru/company/itelma/blog/546372/)
-2. Create minimum 10 CheckIns, 3-5 Emails
+2. Create minimum 10 CheckIns, 3-5 Emails (I couldn't find any other html scripts in my Telegram chat with Travellizy Support, so i've made 1 E-mail and 10 Check-Ins)
 3. Create index page (main page on web)
 
 4hrs 
