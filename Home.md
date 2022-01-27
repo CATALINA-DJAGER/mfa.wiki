@@ -1,7 +1,7 @@
 4hrs
-1. Remove 'Template' model. Set Email.template as path to html file in dir templates. (done, i hope)
-2. [Fixtures](https://docs.djangoproject.com/en/3.2/howto/initial-data/)
-3. [KISS, DRY, etc](https://habr.com/ru/company/itelma/blog/546372/) 
+1. [KISS, DRY, **SOLID** etc](https://habr.com/ru/company/itelma/blog/546372/)
+2. Create minimum 10 CheckIns, 3-5 Emails
+3. Create index page (main page on web)
 
 4hrs 
 codewars, OOP Principles, SOLID, MVC (find in Django)
