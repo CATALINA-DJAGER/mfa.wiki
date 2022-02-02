@@ -1,7 +1,6 @@
 4hrs
 1. [KISS, DRY, **SOLID** etc](https://habr.com/ru/company/itelma/blog/546372/)
-2. Save the page URL and continue with index page
-3. Create index page (main page on web)
+2. [CSS !Selector, Class, ID!](https://www.w3schools.com/css/)
 4. [HTML](https://www.w3schools.com/html/)
 
 4hrs 
