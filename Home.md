@@ -1,8 +1,9 @@
 4hrs
 1. [KISS, DRY, **SOLID** etc](https://habr.com/ru/company/itelma/blog/546372/)
-2. [CSS !Selector, Class, ID!](https://www.w3schools.com/css/)
+2. [CSS](https://www.w3schools.com/css/)
 3. [HTML](https://www.w3schools.com/html/)
 4. [Write short resume using tags (h1, h2, p, ul, a, img) and selectors (id, class, tag, *, >)](https://spaces.w3schools.com/space/atychka/editor)
+5. [MVC](https://habr.com/ru/company/vivid_money/blog/544856/)
 
 4hrs 
 codewars, OOP Principles, SOLID, MVC (find in Django)
