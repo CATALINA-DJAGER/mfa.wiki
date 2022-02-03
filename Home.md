@@ -3,10 +3,10 @@
 2. [CSS](https://www.w3schools.com/css/)
 3. [HTML](https://www.w3schools.com/html/)
 4. [Write short resume using tags (h1, h2, p, ul, a, img) and selectors (id, class, tag, *, >)](https://spaces.w3schools.com/space/atychka/editor)
-5. [MVC](https://habr.com/ru/company/vivid_money/blog/544856/)
+5. [MVC: Show where in my project will be a model, view and controller](https://habr.com/ru/company/vivid_money/blog/544856/)
 
 4hrs 
-codewars, OOP Principles, SOLID, MVC (find in Django)
+codewars
 
 OOP Principles:
 The four principles of object-oriented programming are encapsulation, abstraction, inheritance, and polymorphism.
